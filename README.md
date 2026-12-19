@@ -1,14 +1,5 @@
-<h1 align="center">Olisaemeka Paul Ani</h1>
+### Olisaemeka Paul Ani
 
-<p align="center">
-  Data Science + CS @ SFU · SWE @ ColorStack SFU · Seeking Summer 2027 SWE internships
-</p>
+I write systems software, mostly in C++ and Go.
 
-<p align="center">
-  <a href="https://olisaemeka-paul-ani.github.io/">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/olisaemeka-paul-ani/">LinkedIn</a> ·
-  <a href="https://github.com/Olisaemeka-Paul-Ani/resume/blob/main/Olisaemeka_Ani_Resume.pdf" target="_blank">Resume</a> ·
-  <a href="mailto:ani@olisa.dev">Email</a>
-</p>
-
----
+[olisa.dev](https://olisa.dev) · [LinkedIn](https://linkedin.com/in/olisaemeka-paul-ani) · [ani@olisa.dev](mailto:ani@olisa.dev)
